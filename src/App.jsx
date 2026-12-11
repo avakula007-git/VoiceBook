@@ -27,7 +27,7 @@ function App() {
   const [currentMonth, setCurrentMonth] = useState(new Date());
   const [selectedDate, setSelectedDate] = useState(getToday());
 
-  const API_URL = 'http://localhost:5000';
+ const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
 
   // Load appointments from MongoDB
   useEffect(() => {
